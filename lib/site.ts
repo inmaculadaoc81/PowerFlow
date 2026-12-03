@@ -1,8 +1,8 @@
 // Datos de la web de PowerFlow (desarrolladorpowerautomate.com). Son los mismos que tenía la web publicada.
 export const MARCA = "PowerFlow";
 export const SITE_URL = "https://desarrolladorpowerautomate.com";
-export const SITE_TITLE = "PowerFlow | Automatización Power Automate para empresas en Madrid y España";
-export const SITE_DESCRIPTION = "Deja de copiar, pegar y perseguir tareas. PowerFlow diseña flujos con Microsoft Power Automate para conectar aplicaciones, automatizar procesos y recuperar tiempo.";
+export const SITE_TITLE = "PowerFlow | Automatización con Power Automate en Madrid";
+export const SITE_DESCRIPTION = "Deja de copiar, pegar y perseguir tareas. PowerFlow diseña flujos con Microsoft Power Automate para conectar aplicaciones y automatizar procesos.";
 export const ANALYTICS_ID = "G-Q8YWCEQZPJ";
 export const PRIVACIDAD = "https://kelatos.com/privacy-policy/";
 
