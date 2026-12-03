@@ -5,7 +5,7 @@ import { listaArticulos, type Articulo } from "@/lib/blog";
 export const revalidate = 600;
 
 export const metadata: Metadata = {
-  title: "Blog de Power Automate y automatización para empresas | PowerFlow",
+  title: "Blog de Power Automate y automatización | PowerFlow",
   description: "Guías claras sobre Microsoft Power Automate: aprobaciones, avisos, correo, Excel, SharePoint y conexión con tu ERP o CRM. PowerFlow, Madrid y toda España.",
   alternates: { canonical: "/blog" },
 };
