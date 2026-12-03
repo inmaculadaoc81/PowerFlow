@@ -28,7 +28,7 @@ export default function Hero() {
       <div className="nx-horizonte" aria-hidden><i /><i /></div>
 
       <div className="nx-hero-texto">
-        <h1 className="nx-insignia nx-entra" style={{ "--d": ".05s" } as CSSProperties}><Sparkles size={14} aria-hidden /> Automatización Power Automate para empresas</h1>
+        <h1 className="nx-insignia nx-entra" style={{ "--d": ".05s" } as CSSProperties}><Sparkles size={14} aria-hidden /> Automatización con Power Automate para empresas en Madrid</h1>
         <p className="nx-titular" aria-label="Tu trabajo repetitivo, en piloto automático">
           <Palabras texto="Tu trabajo repetitivo," desde={0} />
           <br />
