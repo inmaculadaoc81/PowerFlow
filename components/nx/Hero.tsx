@@ -1,9 +1,9 @@
 import type { CSSProperties } from "react";
-import Link from "next/link";
-import { ArrowUpRight, Sparkles } from "lucide-react";
+import { Clock, MapPin, MessageCircle, Phone, Star } from "lucide-react";
+import Reserva from "@/components/Reserva";
 import Cielo from "./Cielo";
 import Tablero from "./Tablero";
-import { MARCA, WA } from "@/lib/site";
+import { DIRECCION, MAPA, WA } from "@/lib/site";
 
 /** Cada palabra sale del desenfoque, una detrás de otra. */
 function Palabras({ texto, desde }: { texto: string; desde: number }) {
@@ -19,6 +19,14 @@ function Palabras({ texto, desde }: { texto: string; desde: number }) {
   );
 }
 
+const CONTACTO = [
+  { Icono: MessageCircle, t: "WhatsApp · 24 h · +34 623 201 011", h: WA, ext: true },
+  { Icono: Phone, t: "Atención telefónica 24 h · +34 623 201 011", h: "tel:+34623201011" },
+  { Icono: Clock, t: "Oficina: lunes a viernes · 09:30–18:00" },
+  { Icono: MapPin, t: DIRECCION, h: MAPA, ext: true },
+  { Icono: Star, t: "Ver la ficha y reseñas en Google", h: MAPA, ext: true },
+];
+
 export default function Hero() {
   return (
     <section id="inicio" className="nx-hero" data-luz>
@@ -26,27 +34,30 @@ export default function Hero() {
       <div className="nx-haz" aria-hidden />
       <Cielo className="nx-estrellas" />
       <div className="nx-horizonte" aria-hidden><i /><i /></div>
+      <div className="nx-hero-deco" aria-hidden><Tablero /></div>
 
-      <div className="nx-hero-texto">
-        <h1 className="nx-insignia nx-entra" style={{ "--d": ".05s" } as CSSProperties}><Sparkles size={14} aria-hidden /> Automatización con Power Automate para empresas en Madrid</h1>
-        <p className="nx-titular" aria-label="Tu trabajo repetitivo, en piloto automático">
-          <Palabras texto="Tu trabajo repetitivo," desde={0} />
-          <br />
-          <Palabras texto="en" desde={3} /> <span className="nx-azul"><Palabras texto="piloto automático" desde={4} /></span>
-        </p>
-        <p className="nx-sub nx-entra" style={{ "--d": ".28s" } as CSSProperties}>
-          {MARCA} conecta tus herramientas con Microsoft Power Automate para que el trabajo repetitivo se haga solo y tu equipo se dedique a lo importante.
-        </p>
-        <div className="nx-botones nx-entra" style={{ "--d": ".4s" } as CSSProperties}>
-          <Link href="#cita" className="nx-boton nx-boton-azul">Agendar cita <ArrowUpRight size={16} aria-hidden /></Link>
-          <a href={WA} target="_blank" rel="noopener noreferrer" className="nx-boton nx-boton-cristal">Escribir por WhatsApp <ArrowUpRight size={16} aria-hidden /></a>
+      <div className="nx-hero-grid">
+        <div className="nx-hero-izq">
+          <h1 className="nx-titular">
+            <span className="sr-only">Automatización con Power Automate para empresas en Madrid. </span>
+            <Palabras texto="Tu trabajo repetitivo," desde={0} />
+            <br />
+            <Palabras texto="en" desde={3} /> <span className="nx-azul"><Palabras texto="piloto automático" desde={4} /></span>
+          </h1>
+          <p className="nx-sub nx-entra" style={{ "--d": ".28s" } as CSSProperties}>Reserva una llamada gratuita de 30 minutos y vemos qué proceso puedes automatizar.</p>
+          <ul className="nx-contacto">
+            {CONTACTO.map(({ Icono, t, h, ext }, i) => {
+              const dentro = <><span className="nx-icono"><Icono size={17} /></span><span>{t}</span></>;
+              return (
+                <li key={t} className={`nx-entra${i >= 3 ? " nx-ancha" : ""}`} style={{ "--d": `${0.4 + i * 0.08}s` } as CSSProperties}>
+                  {h ? <a href={h} className="nx-ficha" {...(ext ? { target: "_blank", rel: "noopener noreferrer" } : {})}>{dentro}</a> : <span className="nx-ficha">{dentro}</span>}
+                </li>
+              );
+            })}
+          </ul>
         </div>
-        <p className="nx-nota nx-entra" style={{ "--d": ".5s" } as CSSProperties}>
-          Llamada gratuita de 30 minutos · <a href={WA} target="_blank" rel="noopener noreferrer">WhatsApp +34 623 201 011</a>
-        </p>
+        <div id="cita-portada" className="nx-entra nx-cristal" style={{ "--d": ".5s" } as CSSProperties}><Reserva oscuro /></div>
       </div>
-
-      <div className="nx-entra" style={{ "--d": ".6s" } as CSSProperties}><Tablero /></div>
     </section>
   );
 }
