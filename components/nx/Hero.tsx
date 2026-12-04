@@ -20,7 +20,7 @@ function Palabras({ texto, desde }: { texto: string; desde: number }) {
 }
 
 const CONTACTO = [
-  { Icono: MessageCircle, t: "WhatsApp · 24 h · +34 623 201 011", h: WA, ext: true },
+  { Icono: MessageCircle, t: "WhatsApp · 24 h · +34 696 66 05 98", h: WA, ext: true },
   { Icono: Phone, t: "Atención telefónica 24 h · +34 623 201 011", h: "tel:+34623201011" },
   { Icono: Clock, t: "Oficina: lunes a viernes · 09:30–18:00" },
   { Icono: MapPin, t: DIRECCION, h: MAPA, ext: true },

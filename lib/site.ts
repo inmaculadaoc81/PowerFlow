@@ -6,8 +6,8 @@ export const SITE_DESCRIPTION = "Deja de copiar, pegar y perseguir tareas. Power
 export const ANALYTICS_ID = "G-Q8YWCEQZPJ";
 export const PRIVACIDAD = "https://kelatos.com/privacy-policy/";
 
-export const TELEFONO = "+34 623 201 011";
-export const WA = `https://api.whatsapp.com/send?phone=34623201011&text=${encodeURIComponent("Hola PowerFlow, quiero automatizar un proceso")}`;
+export const TELEFONO = "+34 696 66 05 98";
+export const WA = `https://api.whatsapp.com/send?phone=34696660598&text=${encodeURIComponent("Hola PowerFlow, quiero automatizar un proceso")}`;
 export const DIRECCION = "C/ Joaquín María López, 26 · 28015 Madrid";
 export const MAPA = "https://maps.app.goo.gl/SYNnhm98rdRtmCYv6";
 

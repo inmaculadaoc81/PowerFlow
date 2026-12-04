@@ -49,7 +49,7 @@ export default function Calculadora() {
               <p><span>Hoy</span><i><em style={{ width: "100%" }} /></i><span>{Math.round(horasHoy).toLocaleString("es-ES")} h</span></p>
               <p><span>Después</span><i><em className="verde" style={{ width: `${100 - parte}%` }} /></i><span>{Math.round(horasHoy - horas).toLocaleString("es-ES")} h</span></p>
             </div>
-            <a href={`https://api.whatsapp.com/send?phone=34623201011&text=${encodeURIComponent(mensaje)}`} target="_blank" rel="noopener noreferrer" className="nx-boton nx-boton-azul mt-6 w-full justify-center">
+            <a href={`https://api.whatsapp.com/send?phone=34696660598&text=${encodeURIComponent(mensaje)}`} target="_blank" rel="noopener noreferrer" className="nx-boton nx-boton-azul mt-6 w-full justify-center">
               <MessageCircle size={17} aria-hidden /> Contarnos esta tarea <ArrowUpRight size={15} aria-hidden />
             </a>
             <small>Es una cuenta orientativa con tus datos, no un resultado garantizado: cada proceso es distinto.</small>
