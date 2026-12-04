@@ -26,8 +26,8 @@ export const metadata: Metadata = {
 const FICHA = {
   "@context": "https://schema.org", "@type": "ProfessionalService", name: "PowerFlow Servicio Automatización Power Automate", url: `${SITE_URL}/`,
   description: "Desarrollo y automatización de procesos empresariales con Microsoft Power Automate.", telephone: "+34 623 201 011",
-  address: { "@type": "PostalAddress", streetAddress: "Calle Joaquín María López, 26", addressLocality: "Madrid", postalCode: "28015", addressCountry: "ES" },
-  areaServed: "España", sameAs: ["https://maps.app.goo.gl/SYNnhm98rdRtmCYv6", "https://www.instagram.com/n8n.labs/", "https://www.youtube.com/@n8nlabs_madrid"],
+  address: { "@type": "PostalAddress", streetAddress: "Calle Blasco de Garay 63, Local 2", addressLocality: "Madrid", postalCode: "28015", addressRegion: "Madrid", addressCountry: "ES" },
+  areaServed: "España", sameAs: ["https://maps.google.com/?q=Calle+Blasco+de+Garay+63+Chamberí+Madrid", "https://www.instagram.com/n8n.labs/", "https://www.youtube.com/@n8nlabs_madrid"],
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

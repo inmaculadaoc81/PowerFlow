@@ -8,8 +8,8 @@ export const PRIVACIDAD = "https://kelatos.com/privacy-policy/";
 
 export const TELEFONO = "+34 696 66 05 98";
 export const WA = `https://api.whatsapp.com/send?phone=34696660598&text=${encodeURIComponent("Hola PowerFlow, quiero automatizar un proceso")}`;
-export const DIRECCION = "C/ Joaquín María López, 26 · 28015 Madrid";
-export const MAPA = "https://maps.app.goo.gl/SYNnhm98rdRtmCYv6";
+export const DIRECCION = "C/ Blasco de Garay 63, Local 2 · Chamberí · 28015 Madrid";
+export const MAPA = "https://maps.google.com/?q=Calle+Blasco+de+Garay+63+Chamberí+Madrid";
 
 export const REDES: [string, string][] = [
   ["Instagram", "https://www.instagram.com/n8n.labs/"],
