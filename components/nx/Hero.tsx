@@ -1,9 +1,9 @@
 import type { CSSProperties } from "react";
 import { Clock, MapPin, MessageCircle, Phone, Star } from "lucide-react";
-import Reserva from "@/components/Reserva";
+import FormularioPortada from "@/components/FormularioPortada";
 import Cielo from "./Cielo";
 import Tablero from "./Tablero";
-import { DIRECCION, MAPA, WA } from "@/lib/site";
+import { DIRECCION, MAPA, WA, PRIVACIDAD } from "@/lib/site";
 
 /** Cada palabra sale del desenfoque, una detrás de otra. */
 function Palabras({ texto, desde }: { texto: string; desde: number }) {
@@ -44,7 +44,7 @@ export default function Hero() {
             <br />
             <Palabras texto="en" desde={3} /> <span className="nx-azul"><Palabras texto="piloto automático" desde={4} /></span>
           </h1>
-          <p className="nx-sub nx-entra" style={{ "--d": ".28s" } as CSSProperties}>Reserva una llamada gratuita de 30 minutos y vemos qué proceso puedes automatizar.</p>
+          <p className="nx-sub nx-entra" style={{ "--d": ".28s" } as CSSProperties}>Escríbenos o reserva una llamada gratuita de 30 minutos y vemos qué proceso puedes automatizar.</p>
           <ul className="nx-contacto">
             {CONTACTO.map(({ Icono, t, h, ext }, i) => {
               const dentro = <><span className="nx-icono"><Icono size={17} /></span><span>{t}</span></>;
@@ -56,7 +56,7 @@ export default function Hero() {
             })}
           </ul>
         </div>
-        <div id="cita-portada" className="nx-entra nx-cristal" style={{ "--d": ".5s" } as CSSProperties}><Reserva oscuro /></div>
+        <div id="cita-portada" className="nx-entra nx-cristal" style={{ "--d": ".5s" } as CSSProperties}><FormularioPortada cita="#cita" privacidad={PRIVACIDAD} /></div>
       </div>
     </section>
   );
